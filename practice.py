@@ -3,19 +3,17 @@ arr_input = input()
 arr = [int(x.strip()) for x in arr_input.split(',')]
 
 
-neg_index = 1
-pos_index = 0
-com = []
+n = len(arr)
 
-for nums in arr :
-    if nums > 0 :
-        com.append(arr[pos_index])
-        pos_index += 2
-    else :
-        com.append(arr[neg_index])
-        neg_index += 2
+for i in range (n):
+    if arr[i] == max(arr) and i == n-1 or n ==1:
+        print ("0")
+        break
+    
+    elif arr[i] == max(arr) :
+        print(i+1)
 
-print (com)
+
 
 
     
